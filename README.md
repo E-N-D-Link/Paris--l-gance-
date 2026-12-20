@@ -32,3 +32,10 @@ Le code GitHub Pages est public, mais les données de groupe ne sont accessibles
 - Synchronisation par rechargement toutes les 5 secondes quand la session est active.
 - L'accès au carnet nécessite une connexion Supabase, et la confirmation d'e-mail peut être requise selon les réglages Auth.
 - Vérifier les conditions d'utilisation du fond de carte et du géocodeur avant une utilisation à grande échelle.
+
+## Installation mobile (PWA)
+
+- **iPhone / iPad** : ouvrir le site dans Safari, Partager → Sur l’écran d’accueil → Ajouter (activer « Ouvrir comme app web » si proposé).
+- **Android** : ouvrir le site dans Chrome, utiliser « Installer l’app » ou le menu du navigateur → Installer l’application / Ajouter à l’écran d’accueil.
+- Aucun APK ni App Store requis. Le site et l’application partagent la même base de données ; une nouvelle connexion peut être nécessaire après installation.
+- Le service worker est limité au chemin du site GitHub Pages. Il ne met en cache qu’une page statique de secours hors connexion, jamais les carnets, les réponses Supabase ni les tuiles de carte. L’application principale nécessite une connexion Internet.
